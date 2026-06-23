@@ -1,0 +1,98 @@
+{
+  "collections": [
+    {
+      "collectionId": "users",
+      "description": "User profiles",
+      "documents": [
+        {
+          "documentId": "user1",
+          "fields": {
+            "name": "Alice Johnson",
+            "email": "alice@example.com",
+            "bio": "Love gardening and community events.",
+            "photoURL": "https://picsum.photos/seed/alice/200/200",
+            "createdAt": "2024-01-01T00:00:00Z"
+          }
+        },
+        {
+          "documentId": "user2",
+          "fields": {
+            "name": "Bob Smith",
+            "email": "bob@example.com",
+            "bio": "Handyman, always ready to help.",
+            "photoURL": "https://picsum.photos/seed/bob/200/200",
+            "createdAt": "2024-01-02T00:00:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "collectionId": "posts",
+      "description": "Community posts",
+      "documents": [
+        {
+          "documentId": "post1",
+          "fields": {
+            "content": "Anyone missing a small tabby cat? Found near the park.",
+            "authorId": "user1",
+            "authorName": "Alice Johnson",
+            "authorPhoto": "https://picsum.photos/seed/alice/200/200",
+            "type": "alert",
+            "likes": 5,
+            "createdAt": "2024-05-01T10:00:00Z"
+          }
+        },
+        {
+          "documentId": "post2",
+          "fields": {
+            "content": "Having a garage sale this Saturday at 10 AM! Lots of books and tools.",
+            "authorId": "user2",
+            "authorName": "Bob Smith",
+            "authorPhoto": "https://picsum.photos/seed/bob/200/200",
+            "type": "general",
+            "likes": 12,
+            "createdAt": "2024-05-02T14:30:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "collectionId": "marketplace",
+      "description": "Marketplace items",
+      "documents": [
+        {
+          "documentId": "item1",
+          "fields": {
+            "title": "Mountain Bike",
+            "description": "Used mountain bike in good condition.",
+            "price": 150,
+            "imageUrl": "https://picsum.photos/seed/bike/400/300",
+            "sellerId": "user2",
+            "sellerName": "Bob Smith",
+            "location": "Downtown",
+            "createdAt": "2024-05-03T09:00:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "collectionId": "services",
+      "description": "Local services directory",
+      "documents": [
+        {
+          "documentId": "service1",
+          "fields": {
+            "title": "Quick Fix Plumbing",
+            "category": "Plumber",
+            "description": "Available 24/7 for all plumbing needs.",
+            "providerId": "user2",
+            "providerName": "Bob Smith",
+            "rating": 4.8,
+            "reviews": 15,
+            "createdAt": "2024-01-10T00:00:00Z"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "NextHome Neighbour Connect",
+  "description": "A modern neighbourhood social networking platform with marketplace, community alerts, local services, events, messaging, and admin dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
